@@ -1,0 +1,1 @@
+"""Mini SEO Audit Application."""
